@@ -1,0 +1,17 @@
+{
+  "product": "CoreBeasts",
+  "mode": "public-showcase",
+  "data_policy": "fake-demo-creatures-only",
+  "enabled_demo_sections": [
+    "collection",
+    "creature_detail",
+    "quest_board",
+    "exports"
+  ],
+  "disabled_public_sections": [
+    "unreleased_creatures",
+    "generation_prompts",
+    "private_save_data"
+  ]
+}
+
