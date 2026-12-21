@@ -4,6 +4,12 @@ CoreBeasts is a creature collection and quest-balance prototype focused on game 
 
 This showcase repository is public-safe. Active development, unreleased mechanics, local save data, and experimental generation systems belong in a private `corebeasts-dev` repository.
 
+> **Status (snapshot, May 2026):** This showcase is parked and has not
+> been updated since it was created on 2026-05-08. It contains design
+> notes only — no playable build, screenshots or sample creature data
+> yet. The features below describe the private prototype, not anything
+> runnable from this repository.
+
 ## Product Overview
 
 CoreBeasts lets a designer manage creatures, view collection lines, assign quests, score balance, and prepare structured creature exports. It is best presented as a compact game-design systems prototype.
@@ -20,14 +26,8 @@ CoreBeasts lets a designer manage creatures, view collection lines, assign quest
 
 ## Screenshots
 
-Add polished screenshots here:
-
-| Area | Screenshot |
-| --- | --- |
-| Collection dashboard | `screenshots/corebeasts-dashboard.png` |
-| Creature detail | `screenshots/corebeasts-creature-detail.png` |
-| Quest board | `screenshots/corebeasts-quest-board.png` |
-| Export view | `screenshots/corebeasts-export-view.png` |
+Screenshots have not been added yet. Planned areas: collection
+dashboard, creature detail, quest board and export view.
 
 ## Architecture Overview
 
